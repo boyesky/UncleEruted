@@ -92,7 +92,7 @@ export default function GalleryViewer({ section, onClose }) {
 
       {/* Thumbnail strip */}
       {total > 1 && (
-        <div className="flex gap-2 overflow-x-auto px-5 py-4 sm:justify-center sm:px-8">
+        <div className="flex gap-2 overflow-x-auto px-5 py-4 sm:px-8">
           {section.images.map((src, i) => (
             <button
               key={src}

@@ -3,7 +3,7 @@ import React from "react";
 const PortHero = () => {
   return (
     <section>
-      <article className="h-[70vh] flex lg:flex-row flex-col justify-between itemscenter bgcenter bgno-repeat bg[length:58%_40%] lgbg-[length:40%_98%] lg:mt-[85px] bg[url('https://websitedemos.net/photographer-04/wp-content/uploads/sites/507/2019/10/portfolio-13-free-img.png')]">
+      <article className="h[70vh] min-h-[70vh] flex lg:flex-row flex-col justify-between lg:mt-[85px]">
         <h2 className="flex-1 pl-10 text-[#cd84e1] text-5xl lg:text-7xl font-bold">
           PORTFOLIO
         </h2>

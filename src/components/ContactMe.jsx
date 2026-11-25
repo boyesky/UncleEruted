@@ -26,7 +26,7 @@ const ContactMe = () => {
       .then(
         (result) => {
           console.log("SUCCESS!", result.text);
-          setStatus("succcess");
+          setStatus("success");
           formRef.current.reset();
 
           setTimeout(() => {
@@ -45,7 +45,7 @@ const ContactMe = () => {
   };
   return (
     <>
-      <section className="flex flex-col lg:flex-row justify-between h-[120vh]">
+      <section className="flex flex-col lg:flex-row justify-between h[120vh] lg:min-h-[120vh]">
         <div className="flex-[20%] m-auto py-10 lg:py-0 gap-5 lg:gap-0 lg:space-y-10 flex lg:flex-col flex-row items-center">
           <a
             href="tel:+2349069352665"
@@ -86,7 +86,11 @@ const ContactMe = () => {
           <h3 className="text-3xl font-poppins font-semibold py-5 text-[#ae44cb]">
             Planning a shoot?
           </h3>
-          <form ref={formRef} onSubmit={sendEmail} className="space-y-10 p-10">
+          <form
+            ref={formRef}
+            onSubmit={sendEmail}
+            className="space-y-10 p10 p-6 sm:p-10"
+          >
             <div className="h-[50px] w-full border-[1px] rounded-lg border-[#4a4b7c]">
               <input
                 type="text"
@@ -151,7 +155,7 @@ const ContactMe = () => {
             )}
           </form>
         </div>
-        <div className="flex-[40%] bg-gra500 lg:pt-48 pt-20 space-y-8">
+        <div className="flex-[40%] lg:pt-48 pt-20 space-y-8">
           <h2 className="lg:text-[44px] font-poppins text-3xl font-semibold text-[#ae44cb] text-center">
             CONTACT ME
           </h2>
@@ -171,7 +175,7 @@ const ContactMe = () => {
           </div>
         </div>
       </section>
-      <div className="mt-[200px] lg:mt-0 lg:pt10 bg-black">
+      <div className="mt[200px] mt-10 lg:mt-0 bg-black">
         <iframe
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.3370762692475!2d3.926672200000001!3d7.427899800000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1039ed49df2fcab7%3A0x50c4d75edb25b138!2sElder%20Adedokun%20Cl%2C%20Ibadan%20200132%2C%20Oyo!5e0!3m2!1sen!2sng!4v1764770644308!5m2!1sen!2sng"
           className="w-full"

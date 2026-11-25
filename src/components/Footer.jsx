@@ -1,7 +1,6 @@
 import React, { useEffect } from "react";
 import { FaFacebookSquare, FaLinkedin, FaWhatsapp } from "react-icons/fa";
 import { FaSquareInstagram, FaSquareXTwitter } from "react-icons/fa6";
-
 import logg from "../assets/logonew.jpg";
 import AOS from "aos";
 import "aos/dist/aos.css";
@@ -29,7 +28,7 @@ const Footer = () => {
         </p>
       </div>
 
-      <div className="flex items-center justify-center gap-8 flex-1 px-8">
+      <div className="flex flex-wrap items-center justify-center gap-8 flex-1 px-8 sm:px-8">
         <a
           href="tel:+2349069352665"
           aria-label="Call us"
@@ -65,7 +64,7 @@ const Footer = () => {
       </div>
 
       <div className="space-y-6 flex-1 ">
-        <div className="flex flex-row justify-center  gap-5">
+        <div className="flex flex-row flex-wrap justify-center  gap-5">
           <div className="space-y-2">
             <h4 className="font-semibold font-poppins text-[15px] text-center text-[#ae44cb]">
               WHATSAPP
@@ -87,7 +86,7 @@ const Footer = () => {
           <h4 className="font-semibold font-poppins text-[#ae44cb] text-center text-[15px]">
             Email
           </h4>
-          <p className="text-center font-semibold text-white text-[17px]">
+          <p className="text-center break-words font-semibold text-white text-[17px]">
             okuneyetewo@gmail.com
           </p>
         </div>

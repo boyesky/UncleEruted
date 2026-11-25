@@ -7,7 +7,7 @@ const AboutHero = () => {
   return (
     <section
       style={{ backgroundImage: `url(${image})` }}
-      className="h-[100vh] pt-20 bg-bottom lg:bg-center bg-[length:100%_60%] lg:bg-contain bg-no-repeat w[480px]"
+      className="h[100vh] min-h-screen pt-20 bg-bottom lg:bg-center bg-[length:100%_60%] lg:bg-contain bg-no-repeat w[480px]"
     >
       <article className=" lg:mt-[40px]  bg[20%_10%] px-5  flex lg:flex-row flex-col justify-between lg:items-center bgno-repeat bg[url('https://websitedemos.net/photographer-04/wp-content/uploads/sites/507/2020/03/about-01-free-img.png')]">
         <div className="flex-1 text-[#ae44cb] lg:mt-[-100px]">

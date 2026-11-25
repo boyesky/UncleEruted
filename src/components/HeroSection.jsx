@@ -9,14 +9,14 @@ const HeroSection = () => {
       <Nav />
       <section
         style={{ backgroundImage: `url(${image})` }}
-        className="lg:h-[120vh] h[60vh] bg-center bg-[length:100%_80%] bgcontain bg-no-repeat  lg:bg-[length:100%_110%] bg[url('https://websitedemos.net/photographer-04/wp-content/uploads/sites/507/2020/03/bg-01-free-img.png')]"
+        className="lg:min-h-[120vh] lg:h[120vh] h[60vh] bg-center bg-[length:100%_80%] bgcontain bg-no-repeat  lg:bg-[length:100%_110%] bg[url('https://websitedemos.net/photographer-04/wp-content/uploads/sites/507/2020/03/bg-01-free-img.png')]"
       >
         <article className="lg:pl-10 ">
           <div className="lg:pt-56 pt-[280px] px-5 lg:px-0 space-y-2 lg:space-y-3">
             <h5 className="lg:text-2xl text-xl font-bold text-[#dc7ff6]">
               PROFESSIONAL PHOTOGRAPHER
             </h5>
-            <h1 className="text-2xl font-bungee lg:text-5xl font-bold text-[#f3f1ca] text[#4a4b7c] ">
+            <h1 className="text-2xl md:text-4xl font-bungee lg:text-5xl font-bold text-[#f3f1ca] text[#4a4b7c] ">
               OKUNEYE <br />
               DAVID
             </h1>

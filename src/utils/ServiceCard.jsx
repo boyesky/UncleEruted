@@ -24,7 +24,7 @@ const ServiceCard = ({ head, period, text }) => {
               ))}
           </ul>
         ) : (
-          <p className="text-[14px] font-redaction text-white z-50 w-[350px]">
+          <p className="text-[14px] font-redaction text-white z-50 w[350px] w-full max-w-[350px]">
             {text}
           </p>
         )}

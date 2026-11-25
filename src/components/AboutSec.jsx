@@ -9,14 +9,14 @@ const AboutSec = () => {
     AOS.init();
   }, []);
   return (
-    <section className="bg[#c0c1cf] h-[150vh] lg:py-0 py-10">
+    <section className="bg[#c0c1cf] h[150vh] min-h-[150vh] flex flex-col lg:py-0 py-10">
       <article className="flex h-full flex-col-reverse md:flex-row lg:flexrow flexcol pt20">
         <div
           style={{ backgroundImage: `url(${image})` }}
           className="relative flex-[50%] bg-cover bg-center"
         >
           <div className="bg-black absolute inset-0 opacity-50"></div>
-          <div className=" flex flex-col items-center h-[250px] lg:h-screen justify-center space-y-3 lg:pt-[388px] pt-[490px]">
+          <div className=" flex flex-col items-center min-h-[250px] lg:min-h-screen h[250px] lghscreen justify-center space-y-3 lg:pt-[388px] pt-[490px]">
             <h2 className="z-50 text-white text-sm font-semibold text-center">
               Tell me what you're planning, and let's explore how we can bring
               it to life.

@@ -12,7 +12,7 @@ const ServiceList = () => {
       // data-aos="fade-down"
       // data-aos-easing="linear"
       // data-aos-duration="1000"
-      className="h-[290vh] lg:h-[180vh]  py-20 lg:px-4 gap-[74px] lg:gap-8 grid lg:grid-cols-3 ]"
+      className="h[290vh] lgh[180vh] lg:min-h-[180vh] py-20 lg:px-4 gap-[74px] lg:gap-8 grid lg:grid-cols-3 ]"
     >
       <ServiceCol
         head="Corporate and Headshot"

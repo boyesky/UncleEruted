@@ -14,7 +14,7 @@ const AboutProfile = () => {
         data-aos="fade-down"
         data-aos-easing="linear"
         data-aos-duration="1000"
-        className="relative h-[170vh] lg:h-[150vh] bg-left-top px-4 lg:px-12 bg-no-repeat bg-[url('https://websitedemos.net/photographer-04/wp-content/uploads/sites/507/2019/10/element-03-free-img.png')]"
+        className="relative min-h-[170vh] lg:min-h-[150vh] h[170vh] lgh[150vh] bg-left-top px-4 lg:px-12 bg-no-repeat bg-[url('https://websitedemos.net/photographer-04/wp-content/uploads/sites/507/2019/10/element-03-free-img.png')]"
       >
         <div className="absolute ml-[-80px] inset-0 bg-[#d4d4d4] opacity-80"></div>
         <div className="flex items-center justify-center py-[50px] text-[#ae44cb]">

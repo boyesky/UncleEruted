@@ -8,15 +8,15 @@ const Services = () => {
     AOS.init();
   }, []);
   return (
-    <section className="lg:h-[130vh] bgcenter bg-no-repeat lgbg-[length:30%_100%] bg[url('https://websitedemos.net/photographer-04/wp-content/uploads/sites/507/2019/10/services-02-free-img.png')]">
-      <h1 className="text-7xl font-poppins font-bold text-[#ae44cb] text-center pt-10 lg:pt-32">
+    <section className="lgh[130vh] lg:min-h-[130vh]">
+      <h1 className="sm:text-7xl text-5xl font-poppins font-bold text-[#ae44cb] text-center pt-10 lg:pt-32">
         SERVICES
       </h1>
       <article
         data-aos="fade-down"
         data-aos-easing="linear"
         data-aos-duration="1000"
-        className="py-16 px-10 gap-14 grid lggrid-cols-[3fr_1fr] lg:grid-cols-3"
+        className="py-16 px-6 sm:px-10 gap-14 grid lg:grid-cols-3"
       >
         <ServiceCard
           head="CORPORATE & HEADSHOT PHOTOGRAPHY"
